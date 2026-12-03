@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "89d90e895d0eff86b8d6d3b41924a3d1",
+    "content-hash": "87fe24aafe664e119e775138efeb3275",
     "packages": [],
     "packages-dev": [
         {
@@ -221,12 +221,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ghostwriter/coding-standard.git",
-                "reference": "03a425e9ccf2bb73505789eeff79fa0ac9f9f660"
+                "reference": "26aac0bd9386b7e7327ad34912ac0ccee7da3c63"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ghostwriter/coding-standard/zipball/03a425e9ccf2bb73505789eeff79fa0ac9f9f660",
-                "reference": "03a425e9ccf2bb73505789eeff79fa0ac9f9f660",
+                "url": "https://api.github.com/repos/ghostwriter/coding-standard/zipball/26aac0bd9386b7e7327ad34912ac0ccee7da3c63",
+                "reference": "26aac0bd9386b7e7327ad34912ac0ccee7da3c63",
                 "shasum": ""
             },
             "require": {
@@ -281,10 +281,10 @@
                 "pestphp/pest": "*"
             },
             "require-dev": {
-                "boundwize/structarmed": "^0.17.3",
+                "boundwize/structarmed": "^0.22.11",
                 "ghostwriter/phpunit-assertions": "^0.1.1",
                 "mockery/mockery": "^1.6.15",
-                "phpunit/phpunit": "^13.3.3"
+                "phpunit/phpunit": "^13.4.8"
             },
             "default-branch": true,
             "type": "library",
@@ -336,7 +336,8 @@
                     "type": "paypal"
                 }
             ],
-            "time": "2026-09-10T17:59:23+00:00"
+            "time": "2026-11-25T20:57:23+00:00",
+            "published-time": "2026-11-25T20:58:38+00:00"
         },
         {
             "name": "ghostwriter/phpunit-assertions",
@@ -2514,5 +2515,5 @@
     "platform-overrides": {
         "php": "8.4.999"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
